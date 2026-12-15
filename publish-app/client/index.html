@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>GANTZ 香港：Last Survivor</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="ui/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <section id="screen-login" class="screen active"></section>
+    <section id="screen-room" class="screen"></section>
+    <section id="screen-battle" class="screen">
+      <canvas id="game"></canvas>
+      <div id="hud"></div>
+    </section>
+    <div id="matching" class="overlay hidden"></div>
+    <div id="modal-root"></div>
+    <div id="toast-root"></div>
+  </div>
+
+  <script type="importmap">
+    { "imports": { "three": "/vendor/three/three.module.js", "three/addons/": "/vendor/three-addons/" } }
+  </script>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/shared/types.js"></script>
+  <script src="gameplay/util.js"></script>
+  <script src="gameplay/pathfinding.js"></script>
+  <script src="assets/assetManifest.js"></script>
+  <script src="assets/mapFx.js"></script>
+  <script src="assets/renderer3d.js"></script>
+  <script src="input/audio.js"></script>
+  <script src="input/inputBinding.js"></script>
+  <script src="gameplay/zoneSystem.js"></script>
+  <script src="gameplay/skillSystem.js"></script>
+  <script src="gameplay/aiBot.js"></script>
+  <script src="gameplay/playerControl.js"></script>
+  <script src="gameplay/storyMode.js"></script>
+  <script src="gameplay/battleEngine.js"></script>
+  <script src="net.js"></script>
+  <script src="ui/loginScreen.js"></script>
+  <script src="ui/gantzRoomUI.js"></script>
+  <script src="ui/battleHUD.js"></script>
+  <script src="ui/cinematic.js"></script>
+  <script src="main.js"></script>
+  <script type="module" src="three-boot.js"></script>
+</body>
+</html>
