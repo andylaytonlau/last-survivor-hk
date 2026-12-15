@@ -1,0 +1,10 @@
+node_modules/
+data/accounts.json
+data/*.tmp
+*.log
+.DS_Store
+
+tools/blender/preview/
+server.err
+__pycache__/
+tools/blender/cache/
